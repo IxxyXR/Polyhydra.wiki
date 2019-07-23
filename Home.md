@@ -1,6 +1,39 @@
 # Installation
 
-# GUI Usage
+There are reasonable up to date builds for Windows and Mac on the Releases page: https://github.com/IxxyXR/Polyhydra/releases
+
+Just click "Assets" for the release that's nearest the top and choose the zip file for either Mac or Windows as appropriate.
+
+Unzip it, move it somewhere convenient and then double click on the app itself. 
+
+Alternatively you can install it from itch.io: https://andybak.itch.io/polyhydra
+
+# Installation from source
+
+If you're brave then you can use the bleeding edge version directly in Unity. Download the source and open it via Unity Hub. Unity Hub will tell you the correct version of Unity to use. You're probably safe to use a slightly later version than the one I've used. i.e. If I used 2018.4f1 then 2018.4f3 or f4 will be fine and 2019.1 will also probably be fine. The more the difference, the more chance things will break.
+
+# Usage
+
+The app will launch with a sample polyhedron filling most of the screen. You can drag it and spin it using the mouse.
+
+There are four main tabs:
+
+## Presets
+
+This is a good place to start playing. These are saved polyhedra that I made or stumbled across while editing and testing. I add new ones every release and they are a good showcase of what's possible. Just click and it will load and replace your current polyhedra. Some of the more complex ones can take a few seconds to appear.
+
+You can also save your own creations here. Just type in a name and click the save button.
+
+Finally there are buttons at the bottom to reset the presets (this won't affect any you've created unless you've used the same name as one of my default presets) and open the presets folder (useful for copying presets to another machine or sending them to somebody else).
+
+## Geometry
+
+## Animation 
+
+This tab currently doesn't do anything but it's next on my to do list.
+
+## Appearance
+
 
 # Usage from within the Unity editor
 
