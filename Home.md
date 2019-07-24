@@ -34,7 +34,7 @@ Learn more about [creating your own polyhedral forms](./The-Geometry-tab:-creati
 
 ## Animation 
 
-This tab currently doesn't do anything but it's next on my to do list.
+This tab is experimental and doesn't do anything right now.
 
 ## Appearance
 
