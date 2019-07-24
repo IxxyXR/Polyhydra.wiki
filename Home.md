@@ -65,6 +65,16 @@ Lots hopefully...
 7. Export and sharing features
 8. Less bugs...
 
+A few other items I'm pondering:
+
+1. Allow face selection on all ops by checking that all faces sharing an edge match the rule
+2. Code all ops as primitive ops so we can better preserve face roles through the chain.
+3. Animation: truncation and stellation? P/Q animation similar to 3DS Max's Hedra?
+5. Augmentation
+6. Stellation
+7. Undo
+10. visualise the generation in slow-motion or even via animation where possible 
+
 ## Credits
 
 See the [Readme](https://github.com/IxxyXR/Polyhydra/blob/master/README.md)
