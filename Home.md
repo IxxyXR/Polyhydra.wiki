@@ -1,3 +1,5 @@
+![](https://github.com/IxxyXR/Polyhydra/blob/master/docs/polyhydra_title_row.png?raw=true)
+
 # Installation
 
 There are reasonable up to date builds for Windows and Mac on the [Releases page](https://github.com/IxxyXR/Polyhydra/releases) (Just click "Assets" for the release that's nearest the top and choose the zip file for either Mac or Windows as appropriate.)
