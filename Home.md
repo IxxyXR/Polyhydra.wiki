@@ -1,12 +1,10 @@
 # Installation
 
-There are reasonable up to date builds for Windows and Mac on the Releases page: https://github.com/IxxyXR/Polyhydra/releases
-
-Just click "Assets" for the release that's nearest the top and choose the zip file for either Mac or Windows as appropriate.
+There are reasonable up to date builds for Windows and Mac on the [Releases page](https://github.com/IxxyXR/Polyhydra/releases) (Just click "Assets" for the release that's nearest the top and choose the zip file for either Mac or Windows as appropriate.)
 
 Unzip it, move it somewhere convenient and then double click on the app itself. 
 
-Alternatively you can install it from itch.io: https://andybak.itch.io/polyhydra
+Alternatively you can install it from [itch.io](https://andybak.itch.io/polyhydra)
 
 # Installation from source
 
