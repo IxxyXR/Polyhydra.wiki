@@ -22,3 +22,14 @@ However - we don't keep the existing vertices so the final shape looks quite dif
 
 ![](https://camo.githubusercontent.com/e88efe13bfe9af84f55093f534209098c72d135f/68747470733a2f2f7261772e6769746875622e636f6d2f6d696b6f6c616c7973656e6b6f2f636f6e7761792d686172742f6d61737465722f696d616765732f615f2e706e67)
 
+You can find detailed descriptions of all the operators on Wikipedia and other places but here are a few interesting points to note:
+
+1. Some operators can be formed by combining other operators. For example "Expand" is the same as applying "Ambo twice in a row.
+2. Applying "Dual" twice returns you to the original shape.
+3. Some operators move vertices and some leave them in the same place and simply add new ones. If you can't see any difference try adding another operator afterwards to see what difference it makes. (see "Face scale" below which can help with visualising the results of an operator)
+4. Some operators will fail in certain situations and do nothing. Dual is quite sensitive. Sometimes this is simply a bug which I hopefully fix over time.
+5. Try combining operators and experiment with the order in which they happen. 
+
+## "Pseudo" operators
+
+I've also added a few items to the list that are useful but aren't Conway operators. For example "Face scale" separates each face from it's neighbours and shrinks or grows it relative to its center. 
