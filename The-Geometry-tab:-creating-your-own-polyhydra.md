@@ -14,3 +14,11 @@ When we apply Kis to a polyhedron we simply add a new vertex in the center of ev
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Conway_kC.png/150px-Conway_kC.png)
 
+Another simple operator is Ambo. In this case we add a new vertex in the middle of each existing edge:
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Conway_aC.png/150px-Conway_aC.png)
+
+However - we don't keep the existing vertices so the final shape looks quite different:
+
+![](https://camo.githubusercontent.com/e88efe13bfe9af84f55093f534209098c72d135f/68747470733a2f2f7261772e6769746875622e636f6d2f6d696b6f6c616c7973656e6b6f2f636f6e7761792d686172742f6d61737465722f696d616765732f615f2e706e67)
+
