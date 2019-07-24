@@ -26,6 +26,8 @@ You can also save your own creations here. Just type in a name and click the sav
 
 Finally there are buttons at the bottom to reset the presets (this won't affect any you've created unless you've used the same name as one of my default presets) and open the presets folder (useful for copying presets to another machine or sending them to somebody else).
 
+Here's a gallery showing the [current presets](https://photos.google.com/share/AF1QipMnGjsx_xAjhpFoy7ersx7M_dAJhPf4kRXg9tPq6QGRn57trjYjPZEr6_pnC-EzeA?key=YWJqbm9tamJnajNmbGNmZ0htQldaeDlzd3NlWHpn) (correct to July 2019)
+
 ## Geometry
 
 This is the heart of Polyhydra and deserves it's own section. If you load a preset then switch to this tab to see how it is constructed. Try tweaking some of the default presets. Not every change will result in a visible difference but it should become clear as you get the hang of each operator which combinations will produce interesting results.
