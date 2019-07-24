@@ -40,8 +40,15 @@ This tab is experimental and doesn't do anything right now.
 
 ## Appearance
 
+This tab allows you to apply purely visual presets that don't change the geometry. They do affect, the lighting, background, textures and post-processing effects.
 
 # Usage from within the Unity editor
+
+Open up the Main scene in the root Assets folder and play around.
+
+The main component is called Polyhydra. Placing this on an object with a Mesh Filter and Mesh Renderer should be all you need to generate polyhedra via the GeneratePolyhedra method.
+
+More documentation to come.
 
 # Credits
 
