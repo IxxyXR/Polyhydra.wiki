@@ -52,15 +52,16 @@ More documentation to come.
 
 ## Upcoming Features
 
-Lots hopefully
+Lots hopefully...
 
-1. More base polyhedra (Johnson Solids, irregular shapes)
+1. More base polyhedra (Johnson solids, torii, irregular shapes such as T-forms etc.)
 2. More operators (Goldberg/geodesic, joined medial, parameterized forms of existing operators)
 3. More pseudo-operators (The sky is the limit here. Suggestions are welcome)
 4. A better UI - I'm prototyping ideas for a more visual UI that will translate nicely to...
 5. VR support. It looks awesome in VR. I just need a nice user interface.
 6. More varied and better quality appearance presets. I'm moving to the new Unity HDRP which will allow a lot more control. I'd like to focus on more organic, filmic looks.
 7. Export and sharing features
+8. Less bugs...
 
 # Credits
 
