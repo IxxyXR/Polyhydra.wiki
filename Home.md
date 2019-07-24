@@ -1,6 +1,6 @@
 ![](https://github.com/IxxyXR/Polyhydra/blob/master/docs/polyhydra_title_row.png?raw=true)
 
-# Installation
+## Installation
 
 There are reasonable up to date builds for Windows and Mac on the [Releases page](https://github.com/IxxyXR/Polyhydra/releases) (Just click "Assets" for the release that's nearest the top and choose the zip file for either Mac or Windows as appropriate.)
 
@@ -8,11 +8,11 @@ Unzip it, move it somewhere convenient and then double click on the app itself.
 
 Alternatively you can install it from [itch.io](https://andybak.itch.io/polyhydra)
 
-# Installation from source
+## Installation from source
 
 If you're brave then you can use the bleeding edge version directly in Unity. Download the source and open it via Unity Hub. Unity Hub will tell you the correct version of Unity to use. You're probably safe to use a slightly later version than the one I've used. i.e. If I used 2018.4f1 then 2018.4f3 or f4 will be fine and 2019.1 will also probably be fine. The more the difference, the more chance things will break.
 
-# Usage
+## Usage
 
 The app will launch with a sample polyhedron filling most of the screen. You can drag it and spin it using the mouse.
 
@@ -42,7 +42,7 @@ This tab is experimental and doesn't do anything right now.
 
 This tab allows you to apply purely visual presets that don't change the geometry. They do affect, the lighting, background, textures and post-processing effects.
 
-# Usage from within the Unity editor
+## Usage from within the Unity editor
 
 Open up the Main scene in the root Assets folder and play around.
 
@@ -50,7 +50,7 @@ The main component is called Polyhydra. Placing this on an object with a Mesh Fi
 
 More documentation to come.
 
-# Upcoming Features
+## Upcoming Features
 
 Lots hopefully...
 
@@ -63,6 +63,6 @@ Lots hopefully...
 7. Export and sharing features
 8. Less bugs...
 
-# Credits
+## Credits
 
 See the [Readme](https://github.com/IxxyXR/Polyhydra/blob/master/README.md)
