@@ -44,3 +44,5 @@ This tab is experimental and doesn't do anything right now.
 # Usage from within the Unity editor
 
 # Credits
+
+See the [Readme](https://github.com/IxxyXR/Polyhydra/blob/master/README.md)
