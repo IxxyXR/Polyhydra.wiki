@@ -33,3 +33,14 @@ You can find detailed descriptions of all the operators on Wikipedia and other p
 ## "Pseudo" operators
 
 I've also added a few items to the list that are useful but aren't Conway operators. For example "Face scale" separates each face from it's neighbours and shrinks or grows it relative to its center. 
+
+## Face selection
+
+Where it makes sense - you can choose to apply an operator to only a subset of faces. For example Kis can be applied selectively in this way. (Operators that effect edges have to work on all faces as a face's edges are shared with it's neighbours). You can select faces based on the number of sides and other criteria.
+
+## The "Amount" slider
+
+Depending on the operator this will control various things:
+
+1. For operators such as "Kis" this controls how much the new vertex is pushed towards or away from the center of the polyhedron
+2. For operators that add vertices this will sometimes effect the placement of the new vertices. (Usually only when the new vertices are already placed off center - either on the edge or on a face)
