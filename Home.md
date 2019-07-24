@@ -30,6 +30,8 @@ Finally there are buttons at the bottom to reset the presets (this won't affect 
 
 This is the heart of Polyhydra and deserves it's own section. If you load a preset then switch to this tab to see how it is constructed. Try tweaking some of the default presets. Not every change will result in a visible difference but it should become clear as you get the hang of each operator which combinations will produce interesting results.
 
+Learn more about [creating your own polyhedral forms](./The-Geometry-tab:-creating-your-own-polyhydra)
+
 ## Animation 
 
 This tab currently doesn't do anything but it's next on my to do list.
