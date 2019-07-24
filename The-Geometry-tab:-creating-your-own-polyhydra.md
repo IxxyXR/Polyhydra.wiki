@@ -12,3 +12,5 @@ Let's start with an example. The simplest operator to understand is probably "Ki
 
 When we apply Kis to a polyhedron we simply add a new vertex in the center of every face which we then push outwards or inwards towards the center point of the whole polyhedron. So for a cube we end up changing each square face into 4 triangular faces - one for each edge. 
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Conway_kC.png/150px-Conway_kC.png)
+
