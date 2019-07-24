@@ -18,7 +18,7 @@ The app will launch with a sample polyhedron filling most of the screen. You can
 
 There are four main tabs:
 
-## Presets
+### Presets
 
 This is a good place to start playing. These are saved polyhedra that I made or stumbled across while editing and testing. I add new ones every release and they are a good showcase of what's possible. Just click and it will load and replace your current polyhedra. Some of the more complex ones can take a few seconds to appear.
 
@@ -28,17 +28,17 @@ Finally there are buttons at the bottom to reset the presets (this won't affect 
 
 Here's a gallery showing the [current presets](https://photos.google.com/share/AF1QipMnGjsx_xAjhpFoy7ersx7M_dAJhPf4kRXg9tPq6QGRn57trjYjPZEr6_pnC-EzeA?key=YWJqbm9tamJnajNmbGNmZ0htQldaeDlzd3NlWHpn) (correct to July 2019)
 
-## Geometry
+### Geometry
 
 This is the heart of Polyhydra and deserves it's own section. If you load a preset then switch to this tab to see how it is constructed. Try tweaking some of the default presets. Not every change will result in a visible difference but it should become clear as you get the hang of each operator which combinations will produce interesting results.
 
 Learn more about [creating your own polyhedral forms](./The-Geometry-tab:-creating-your-own-polyhydra)
 
-## Animation 
+### Animation 
 
 This tab is experimental and doesn't do anything right now.
 
-## Appearance
+### Appearance
 
 This tab allows you to apply purely visual presets that don't change the geometry. They do affect, the lighting, background, textures and post-processing effects.
 
@@ -50,7 +50,7 @@ The main component is called Polyhydra. Placing this on an object with a Mesh Fi
 
 More documentation to come.
 
-## Upcoming Features
+# Upcoming Features
 
 Lots hopefully...
 
